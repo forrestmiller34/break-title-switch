@@ -1,3 +1,6 @@
+![Demo](demo.gif)
+
+
 # OBS Ticker Cycler
 
 A tiny tool that lets you cycle through scrolling break messages on your stream with a single hotkey press. No OBS plugin needed — just a Python script and a text file.
